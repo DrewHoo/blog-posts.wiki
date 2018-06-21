@@ -1,0 +1,2 @@
+oh-my-zsh type shell nice things: https://github.com/lukesampson/pshazz
+why in the hell does powershell not persist history?! https://software.intel.com/en-us/blogs/2014/06/17/giving-powershell-a-persistent-history-of-commands
